@@ -1,0 +1,33 @@
+{
+ "n": 4988,
+ "name": "Indoor Plants Guide",
+ "function": "Interactive indoor plants guide with educational guidance, myths and truths and FAQs",
+ "palette": "#90e0a8",
+ "layout": "grid",
+ "port": 49880,
+ "defaults": [
+  26.0,
+  6.5,
+  1.0,
+  8.0
+ ],
+ "result": [
+  19.5,
+  2.44,
+  14.5,
+  25.0
+ ],
+ "inputs": [
+  "Topics to learn (indoor plants)",
+  "Topics already covered",
+  "Topics per week",
+  "Weeks of study"
+ ],
+ "outputs": [
+  "Topics left",
+  "Needed per week",
+  "Projected covered",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M42 66 h36 l-5 34 H47 Z M60 66 v-22 M60 50 q-20-4-24-24 q20 0 24 16 M60 44 q4-20 24-24 q0 20-16 24\" fill=\"none\" stroke=\"#90e0a8\" stroke-width=\"6\" stroke-linejoin=\"round\"/></svg>"
+}
